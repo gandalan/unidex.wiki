@@ -1,0 +1,2 @@
+# Begriffe und Konventionen
+Provider ist ein Programmteil, der modular eine bestimmte Datenart auslagern kann, die von IBOS bereitgestellt wird, oder der eine bestimmte Datenart einlagern kann, die von einem Fremdprogramm angeboten wird. Tabellen- und Spaltennamen werden in `Monospace-Schrift` gekennzeichnet.
