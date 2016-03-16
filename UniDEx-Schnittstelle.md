@@ -1,4 +1,3 @@
-# UniDEx-Schnittstelle
 Autor: Gerhard Neher/Philipp Reif 
 Revision: 8/15.12.2015
 
